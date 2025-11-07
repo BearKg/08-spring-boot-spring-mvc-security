@@ -7,6 +7,13 @@ import org.springframework.web.bind.annotation.GetMapping;
 public class LoginController {
     @GetMapping("/showMyLoginPage")
     public String showMyLoginPage() {
-        return "plain-login";
+        return "fancy-login";
+    }
+
+    // add request mappings for /access-denied
+
+    @GetMapping("/accessDenied")
+    public String showAccessDenied() {
+        return "access-denied";
     }
 }
